@@ -3,8 +3,8 @@ dependencies:
     sdk: flutter
   firebase_core: ^3.0.0
   firebase_auth: ^5.0.0       # Login & Signup-க்கு
-  cloud_firestore: ^5.0.0     # Posts, Comments, Likes, Chats சேமிக்க
-  firebase_storage: ^12.0.0   # புகைப்படங்கள் & வீடியோக்கள் பதிவேற்ற
+  cloud_firestore: ^7.2.0     # Posts, Comments, Likes, Chats சேமிக்க
+  firebase_storage: ^14.1.0   # புகைப்படங்கள் & வீடியோக்கள் பதிவேற்ற
   image_picker: ^1.1.0        # கேலரி/கேமராவில் இருந்து போட்டோ எடுக்க
   video_player: ^2.8.6        # Reels வீடியோக்கள் இயக்க
   provider: ^6.1.2            # State Management-க்கு
