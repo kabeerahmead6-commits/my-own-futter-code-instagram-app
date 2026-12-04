@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'screens/main_layout.dart';
 
-void main() {
-  // Firebase இணைக்கும்போது:
-  // WidgetsFlutterBinding.ensureInitialized();
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  // google-services.json / firebase_options.dart அமைத்த பிறகு கீழே உள்ள வரியை uncomment செய்யவும்:
   // await Firebase.initializeApp();
   runApp(const MyInstagramApp());
 }
@@ -20,7 +21,7 @@ class MyInstagramApp extends StatelessWidget {
         scaffoldBackgroundColor: Colors.black,
         appBarTheme: const AppBarTheme(backgroundColor: Colors.black),
       ),
-      home: const MainLayout(), // Login முடிந்ததும் இங்கு வரும்
+      home: const MainLayout(),
     );
   }
 }
